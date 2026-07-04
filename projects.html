@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- SEO Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Chaitanya Portfolio</title>
+    <meta name="description"
+        content="Explore Chaitanya frontend portfolio, featuring 6 modern, interactive projects styled with clean glassmorphic layouts and accessibility validation.">
+    <meta name="keywords"
+        content="Portfolio Cards, Web Projects, E-Commerce Development, Data Dashboard, Smart Home App, Accessible UI, Screen Reader Friendly">
+    <meta name="author" content="Chaitanya">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://chaitanya.example.com/projects.html">
+    <meta property="og:title" content="Projects | Chaitanya Portfolio">
+    <meta property="og:description"
+        content="Explore Chaitanya frontend portfolio, featuring 6 modern, interactive projects styled with clean glassmorphic layouts and accessibility validation.">
+    <meta property="og:image" content="https://chaitanya.example.com/images/og-preview.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://chaitanya.example.com/projects.html">
+    <meta property="twitter:title" content="Projects | Chaitanya Portfolio">
+    <meta property="twitter:description"
+        content="Explore Chaitanya frontend portfolio, featuring 6 modern, interactive projects styled with clean glassmorphic layouts and accessibility validation.">
+    <meta property="twitter:image" content="https://chaitanya.example.com/images/og-preview.jpg">
+
+    <!-- Favicon Placeholder (SVG Data URI) -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Skip to Main Content Link for Keyboard Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <!-- Header Landmark & Navigation -->
+    <header class="header-main">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html" aria-label="Chaitanya Portfolio Home">Chaitanya</a>
+            </div>
+            <nav aria-label="Main Navigation">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu"
+                    aria-label="Toggle Navigation Menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item"><a href="index.html">Home</a></li>
+                    <li class="nav-item"><a href="about.html">About</a></li>
+                    <li class="nav-item"><a href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Landmark -->
+    <main class="main-content" id="main-content">
+
+        <div class="grid-layout">
+
+            <!-- Primary Projects Listing Section -->
+            <section aria-label="Portfolio Project Showcase" class="animate-on-scroll">
+                <h1>My Projects</h1>
+                <p style="margin-bottom: 2rem;">A selection of applications built with high fidelity, accessibility
+                    standards, and clean code.</p>
+
+                <!-- Projects Grid (6 cards) -->
+                <div class="projects-grid">
+
+                    <!-- Card 1 (E-Commerce Platform) -->
+                    <article class="glass-panel project-card">
+                        <div class="project-image-wrapper">
+                            <div class="project-graphic-placeholder"
+                                style="background-image: url('images/project2.png');" role="img"
+                                aria-label="E-Commerce Mobile Shopping App UI Screenshot"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Velvet Luxe E-Shop</h3>
+                            <p class="project-desc">A premium mobile e-commerce platform offering smooth animations,
+                                persistent local shopping cart state, and WCAG AA form checkouts.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" class="btn btn-outline" target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="View Velvet Luxe GitHub Repository (External Link)">GitHub</a>
+                                <a href="https://example.com" class="btn btn-secondary" target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="View Velvet Luxe Live Demo (External Link)">Live Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 (Operations Dashboard) -->
+                    <article class="glass-panel project-card">
+                        <div class="project-image-wrapper">
+                            <div class="project-graphic-placeholder"
+                                style="background-image: url('images/project1.png');" role="img"
+                                aria-label="Nexus Core Operations Overview Dashboard Screenshot"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Nexus Core Dashboard</h3>
+                            <p class="project-desc">A system metrics monitoring UI. Displays network throughput, server
+                                load graphs, and threat logs with keyboard navigation shortcuts.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">CSS Grid</span>
+                                <span class="tech-tag">Flexbox</span>
+                                <span class="tech-tag">SVG API</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" class="btn btn-outline" target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="View Nexus Core GitHub Repository (External Link)">GitHub</a>
+                                <a href="https://example.com" class="btn btn-secondary" target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="View Nexus Core Live Demo (External Link)">Live Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 (IoT Panel) -->
+                    <article class="glass-panel project-card">
+                        <div class="project-image-wrapper">
+                            <div class="project-graphic-placeholder"
+                                style="background-image: url('images/project3.png');" role="img"
+                                aria-label="Smart Home Energy Savings Control Interface Screenshot"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Smart Home IoT Hub</h3>
+                            <p class="project-desc">A smart home app showing active grids, climate charts, and light
+                                toggles. Clean visual states and interactive slider controls.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML5 APIs</span>
+                                <span class="tech-tag">Vanilla JS</span>
+                                <span class="tech-tag">Web Audio</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" class="btn btn-outline" target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="View Smart Home IoT Hub GitHub Repository (External Link)">GitHub</a>
+                                <a href="https://example.com" class="btn btn-secondary" target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="View Smart Home IoT Hub Live Demo (External Link)">Live Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 4 (Task Management System) -->
+                    <article class="glass-panel project-card">
+                        <div class="project-image-wrapper">
+                            <div class="project-graphic-placeholder"
+                                style="background-image: url('images/project1.png');" role="img"
+                                aria-label="Task Management System Dashboard Interface Screenshot"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Apex Task Manager</h3>
+                            <p class="project-desc">An interactive Kanban dashboard featuring smooth keyboard
+                                drag-and-drop actions and high color contrast visual focus rings.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">ES6 Modules</span>
+                                <span class="tech-tag">CSS3 Variables</span>
+                                <span class="tech-tag">A11y ARIA</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" class="btn btn-outline" target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="View Apex Task Manager GitHub Repository (External Link)">GitHub</a>
+                                <a href="https://example.com" class="btn btn-secondary" target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="View Apex Task Manager Live Demo (External Link)">Live Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 5 (E-Shop Premium Theme) -->
+                    <article class="glass-panel project-card">
+                        <div class="project-image-wrapper">
+                            <div class="project-graphic-placeholder"
+                                style="background-image: url('images/project2.png');" role="img"
+                                aria-label="E-Commerce Mobile Shopping Interface Alternate Screenshot"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Lumiere Premium Store</h3>
+                            <p class="project-desc">A highly accessible e-commerce landing page optimized for screens
+                                and voice-over software, featuring dynamic filter tabs.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Semantic Tags</span>
+                                <span class="tech-tag">Custom CSS</span>
+                                <span class="tech-tag">Forms API</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" class="btn btn-outline" target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="View Lumiere Store GitHub Repository (External Link)">GitHub</a>
+                                <a href="https://example.com" class="btn btn-secondary" target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="View Lumiere Store Live Demo (External Link)">Live Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Card 6 (Energy IoT Monitor) -->
+                    <article class="glass-panel project-card">
+                        <div class="project-image-wrapper">
+                            <div class="project-graphic-placeholder"
+                                style="background-image: url('images/project3.png');" role="img"
+                                aria-label="Energy Savings Monitor App Control UI Screenshot"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3>EcoGrid energy Monitor</h3>
+                            <p class="project-desc">An interactive environmental console monitoring solar energy
+                                generation, battery cycles, and active home electrical outlets.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Vanilla JS</span>
+                                <span class="tech-tag">SVG Paths</span>
+                                <span class="tech-tag">Responsive CSS</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com" class="btn btn-outline" target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="View EcoGrid GitHub Repository (External Link)">GitHub</a>
+                                <a href="https://example.com" class="btn btn-secondary" target="_blank"
+                                    rel="noopener noreferrer" aria-label="View EcoGrid Live Demo (External Link)">Live
+                                    Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- Sidebar Auxiliary Container (Aside Landmark) -->
+            <aside class="aside-sidebar animate-on-scroll" aria-label="Project Repository Overview Sidebar">
+                <div class="glass-panel">
+                    <h3>Repository Stats</h3>
+                    <p>Live statistics tracked across my code repositories.</p>
+                    <div class="stat-item">
+                        <span class="stat-label">Total Commits (2026)</span>
+                        <span class="stat-val">1,248</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Open Source PRs</span>
+                        <span class="stat-val">84</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Tech Stack Breadth</span>
+                        <span class="stat-val">12 Langs</span>
+                    </div>
+                </div>
+
+                <div class="glass-panel"
+                    style="background: linear-gradient(135deg, rgba(139, 92, 246, 0.15), rgba(6, 182, 212, 0.05));">
+                    <h3>Open Source</h3>
+                    <p style="margin-bottom: 0; font-size: 0.95rem;">I am a strong advocate for public accessibility
+                        tooling. 80% of my utilities are published under MIT licenses to help others create semantic web
+                        systems.</p>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- Footer Landmark -->
+    <footer class="footer-main">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2><a href="index.html" aria-label="Chaitanya Portfolio Home">Chaitanya</a></h2>
+                <p>Building high-performance, accessible, and beautiful web experiences with semantic clean code.</p>
+                <div class="footer-socials">
+                    <a href="https://github.com" class="social-link" aria-label="GitHub Profile (External Link)"
+                        target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com" class="social-link" aria-label="LinkedIn Profile (External Link)"
+                        target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z" />
+                        </svg>
+                    </a>
+                    <a href="https://twitter.com" class="social-link" aria-label="Twitter Profile (External Link)"
+                        target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-nav">
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-nav">
+                <h3 class="footer-title">Get in Touch</h3>
+                <div class="footer-contact">
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                        </svg>
+                        <a href="mailto:chaitanya@devportfolio.com"
+                            aria-label="Send email to chaitanya@devportfolio.com">chaitanya@devportfolio.com</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                        </svg>
+                        <a href="tel:+15551234567" aria-label="Call +1 (555) 123-4567">+1 (555) 123-4567</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Chaitanya. All rights reserved. Created for demonstration purposes.</p>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

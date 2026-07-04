@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- SEO Meta Tags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chaitanya | Creative Frontend Engineer Portfolio</title>
+  <meta name="description" content="Welcome to the personal portfolio of Chaitanya, a senior frontend engineer specializing in semantic HTML5, CSS3, accessible layouts (WCAG AA), and modern JavaScript.">
+  <meta name="keywords" content="Frontend Engineer, Web Developer, Portfolio, HTML5, CSS3, JavaScript, Accessibility, WCAG, Responsive Web Design">
+  <meta name="author" content="Chaitanya">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chaitanya.example.com/index.html">
+  <meta property="og:title" content="Chaitanya | Creative Frontend Engineer Portfolio">
+  <meta property="og:description" content="Discover creative interactive projects built with semantic HTML5, glassmorphic CSS3, and strict accessibility design standards.">
+  <meta property="og:image" content="https://chaitanya.example.com/images/og-preview.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://chaitanya.example.com/index.html">
+  <meta property="twitter:title" content="Chaitanya | Creative Frontend Engineer Portfolio">
+  <meta property="twitter:description" content="Discover creative interactive projects built with semantic HTML5, glassmorphic CSS3, and strict accessibility design standards.">
+  <meta property="twitter:image" content="https://chaitanya.example.com/images/og-preview.jpg">
+
+  <!-- Favicon Placeholder (SVG Data URI) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Skip to Main Content Link for Keyboard Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- Header Landmark & Navigation -->
+  <header class="header-main">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="index.html" aria-label="Chaitanya Portfolio Home">Chaitanya</a>
+      </div>
+      <nav aria-label="Main Navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle Navigation Menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+        <ul class="nav-menu" id="nav-menu">
+          <li class="nav-item"><a href="index.html">Home</a></li>
+          <li class="nav-item"><a href="about.html">About</a></li>
+          <li class="nav-item"><a href="projects.html">Projects</a></li>
+          <li class="nav-item"><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Landmark -->
+  <main class="main-content" id="main-content">
+    
+    <!-- Hero Section -->
+    <section class="hero-section" aria-label="Introduction Banner">
+      <div class="hero-content animate-on-scroll">
+        <p class="hero-subtitle">Senior Frontend Architect</p>
+        <h1>Designing Premium Digital Experiences</h1>
+        <p>I build fast, accessible, and responsive user interfaces that bridge the gap between design and functionality. Specializing in standard-compliant semantic markup and micro-animations.</p>
+        <div class="btn-group">
+          <a href="projects.html" class="btn btn-primary" aria-label="View my portfolio projects">View Projects</a>
+          <a href="contact.html" class="btn btn-outline" aria-label="Navigate to contact page">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-graphic animate-on-scroll">
+        <div class="avatar-glow">
+          <div class="avatar-inner">
+            <!-- Developer Icon SVG -->
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 16h-2v-2h2v2zm1.07-7.75l-.9.92C12.45 11.9 12 12.5 12 14h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.25z"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Content Grid Layout -->
+    <div class="grid-layout">
+      
+      <!-- Primary Core Info (Section) -->
+      <section aria-label="Featured Core Areas" class="animate-on-scroll">
+        <h2>My Focus Areas</h2>
+        <p>A balanced mixture of engineering, visual UI arts, and absolute performance.</p>
+
+        <!-- Specialties Grid -->
+        <div class="specialties-grid">
+          <div class="glass-panel specialty-card">
+            <div class="specialty-icon" aria-hidden="true">
+              <!-- Web Layout Icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm0 4v14h16V6H4zm2 2h12v2H6V8zm0 4h12v2H6v-2zm0 4h8v2H6v-2z"/></svg>
+            </div>
+            <h3>Creative UI Development</h3>
+            <p>Crafting stunning, visual interfaces with custom CSS keyframes, transitions, and flexible layouts.</p>
+          </div>
+
+          <div class="glass-panel specialty-card">
+            <div class="specialty-icon" aria-hidden="true">
+              <!-- Access/WCAG Icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 2c5.52 0 10 4.48 10 10s-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2zm1 10h3v-2h-3V7h-2v3H8v2h3v5h2v-5z"/></svg>
+            </div>
+            <h3>A11y Accessibility</h3>
+            <p>Strict conformance to WCAG 2.1 AA rules, screen reader optimization, and solid keyboard traps.</p>
+          </div>
+        </div>
+
+        <!-- Featured Article Element -->
+        <div style="margin-top: 3rem;">
+          <article class="glass-panel animate-on-scroll">
+            <h3 class="timeline-meta" style="color: var(--accent-primary);">Featured Article</h3>
+            <h2>The Importance of Semantic HTML5</h2>
+            <p>Structuring websites with proper semantic headings and containers is not just good SEO practice—it's the absolute baseline for accessibility. In this brief feature, I advocate for writing cleaner, native elements that allow modern assistive technologies to interpret content gracefully.</p>
+            <a href="about.html" class="btn btn-outline" aria-label="Read more about semantic HTML5 on my About page">Read Story</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Sidebar Auxiliary Container (Aside Landmark) -->
+      <aside class="aside-sidebar animate-on-scroll" aria-label="Developer Information Sidebar">
+        <div class="glass-panel">
+          <h3>Quick Stats</h3>
+          <p>Key indicators of my professional focus.</p>
+          <div class="stat-item">
+            <span class="stat-label">Availability</span>
+            <span class="stat-val" style="color: #10b981;">Available for Hire</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Location</span>
+            <span class="stat-val">San Francisco, CA</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Experience</span>
+            <span class="stat-val">8+ Years</span>
+          </div>
+        </div>
+
+        <div class="glass-panel" style="background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(6, 182, 212, 0.1));">
+          <h3>Personal Quote</h3>
+          <blockquote style="font-style: italic; color: var(--text-secondary); margin-top: 1rem;">
+            "The web should be accessible, high-performance, and delightful for everyone, regardless of their device or ability."
+          </blockquote>
+        </div>
+      </aside>
+      
+    </div>
+  </main>
+
+  <!-- Footer Landmark -->
+  <footer class="footer-main">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h2><a href="index.html" aria-label="Chaitanya Portfolio Home">Chaitanya</a></h2>
+        <p>Building high-performance, accessible, and beautiful web experiences with semantic clean code.</p>
+        <div class="footer-socials">
+          <a href="https://github.com" class="social-link" aria-label="GitHub Profile (External Link)" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+          <a href="https://linkedin.com" class="social-link" aria-label="LinkedIn Profile (External Link)" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></svg>
+          </a>
+          <a href="https://twitter.com" class="social-link" aria-label="Twitter Profile (External Link)" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer-nav">
+        <h3 class="footer-title">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-nav">
+        <h3 class="footer-title">Get in Touch</h3>
+        <div class="footer-contact">
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <a href="mailto:chaitanya@devportfolio.com" aria-label="Send email to chaitanya@devportfolio.com">chaitanya@devportfolio.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <a href="tel:+15551234567" aria-label="Call +1 (555) 123-4567">+1 (555) 123-4567</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Chaitanya. All rights reserved. Created for demonstration purposes.</p>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
